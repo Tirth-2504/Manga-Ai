@@ -1,0 +1,1 @@
+Draw a manga panel showing: {scene_description}. Include emotional tone: {emotion}. Use cinematic framing.

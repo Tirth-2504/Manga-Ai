@@ -1,0 +1,1 @@
+Create a manga-style character named {name}. Traits: {traits}. Style: black and white, expressive eyes, dynamic pose.
